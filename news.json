@@ -1,0 +1,56 @@
+{
+  "compiled": "Stories as reported by 16:00 CST, 3 December 2026",
+  "date": "Thursday 3 December 2026",
+  "footer": "Sources: Reuters, CNN, The Times, Yonhap, EUNAVFOR, Spotify Newsroom · 3 Dec 2026, as of 16:00 CST.",
+  "lead": {
+    "headline": "Russian drones hit Kyiv and Kharkiv; German embassy damaged",
+    "source": "Reuters",
+    "summary": "A day of drone strikes killed at least 21 people across Ukraine, Kyiv said. A drone exploded outside Germany's embassy in central Kyiv, shattering windows; the National Opera House was damaged. Six died at a bus station in Kharkiv.",
+    "tag": "WAR IN UKRAINE"
+  },
+  "masthead": "THE WORLD IN ONE DAY",
+  "stories": [
+    {
+      "headline": "Rubio: Ukraine war could spread with “unimaginable” dangers",
+      "source": "Reuters / CNN",
+      "summary": "Rubio warned the war could “metastasize” beyond Ukraine. Allies split over Poland’s call to shoot down missiles; Rutte: no consensus.",
+      "tag": "NATO"
+    },
+    {
+      "headline": "Seoul: China has not accepted North Korea as a nuclear state",
+      "source": "Reuters / Yonhap",
+      "summary": "After Kim Jong Un’s first state visit to China, Seoul said Beijing’s welcome should not be read as accepting the North’s nuclear arsenal.",
+      "tag": "ASIA"
+    },
+    {
+      "headline": "Trump clears Syria for US military aid",
+      "source": "Reuters",
+      "summary": "A determination makes Syria eligible for US military aid — a further step in normalising ties after Assad’s fall. No weapons named.",
+      "tag": "MIDDLE EAST"
+    },
+    {
+      "headline": "Nvidia chief due before US Senate as chip-smuggling probes widen",
+      "source": "Reuters / Bloomberg",
+      "summary": "Huang is due to testify today after telling House lawmakers some Nvidia AI chips reached China. The DOJ subpoenaed Nvidia as a witness.",
+      "tag": "TECHNOLOGY"
+    },
+    {
+      "headline": "Congress races to avert a shutdown",
+      "source": "The Hill / NorthJersey.com",
+      "summary": "Funding runs out on 11 December with no spending bill passed. Talks centre on Pentagon funding and limits on money for offensive operations against Iran.",
+      "tag": "UNITED STATES"
+    },
+    {
+      "headline": "EU boards its first “shadow fleet” tanker in the Arabian Sea",
+      "source": "EUNAVFOR / AP",
+      "summary": "EU forces boarded the sanctioned tanker Soufia 1 on 1 December and found it sailing without a flag — a first for Operation Atalanta.",
+      "tag": "THE SEAS"
+    },
+    {
+      "headline": "Bad Bunny tops Spotify Wrapped for a record fifth time",
+      "source": "Spotify Newsroom",
+      "summary": "Spotify’s 2026 Wrapped names Bad Bunny its most-streamed global artist again, with more than 19.5 billion streams. Drake leads in the US, ahead of Taylor Swift.",
+      "tag": "CULTURE"
+    }
+  ]
+}
